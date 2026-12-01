@@ -1,4 +1,4 @@
-# diabetes-prediction-
+# diabetes-prediction
 Diabetic prediction using logistic regression on the Pima Indians datasets.
 A machine learning project that predicts whether a patient has diabetes from medical measurements, using **Logistic Regression** on the Pima Indians Diabetes dataset.
 
